@@ -1,0 +1,7 @@
+Sabrina de Souza Laurindo
+RA:24408832-2
+ADS4S - Turma B Noturno
+ 
+A fim de testar no http://localhost:8081/swagger-ui/index.html#/ POST / aluno
+
+Insira { "id": 6, "nome": "sabrina", "matricula": "666", "status": "INATIVO", "curso": null },
